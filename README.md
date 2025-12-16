@@ -38,6 +38,8 @@
 1.  克隆本项目到本地：
     ```bash
     git clone https://gitee.com/waeng/wanglaiji.git
+    或者
+    git clone https://github.com/waengluo/wanglaiji.git
     ```
 2.  使用 DevEco Studio 打开项目根目录。
 3.  等待项目同步（Sync）完成，自动下载依赖（ohpm）。
