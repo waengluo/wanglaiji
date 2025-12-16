@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="216" height="216" viewBox="0 0 216 216" xmlns="http://www.w3.org/2000/svg">
+  <!-- 装饰性边框 -->
+  <rect x="12" y="12" width="192" height="192" rx="36" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.3"/>
+  
+  <!-- 文字 "望来记" -->
+  <text x="108" y="95" 
+        font-family="Arial, sans-serif" 
+        font-size="56" 
+        font-weight="bold" 
+        fill="#FFFFFF" 
+        text-anchor="middle"
+        letter-spacing="2">往来记</text>
+  
+  <!-- 副标题 -->
+  <text x="108" y="145" 
+        font-family="Arial, sans-serif" 
+        font-size="25"
+        fill="#FFFFFF" 
+        text-anchor="middle"
+        opacity="1"
+        letter-spacing="8">人情记录</text>
+  
+  <!-- 装饰性图案 - 顶部 -->
+  <circle cx="108" cy="30" r="3" fill="#FFFFFF" opacity="0.5"/>
+  
+  <!-- 装饰性图案 - 底部 -->
+  <circle cx="108" cy="186" r="3" fill="#FFFFFF" opacity="0.5"/>
+</svg>
+

@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- 中国风账本样式的图表 -->
+    <!-- 柱状图 -->
+    <rect x="5" y="14" width="3" height="6" rx="1" fill="#CA3A32" opacity="0.8"/>
+    <rect x="10.5" y="10" width="3" height="10" rx="1" fill="#D2232A"/>
+    <rect x="16" y="6" width="3" height="14" rx="1" fill="#CA3A32" opacity="0.6"/>
+    <!-- 装饰性祥云 -->
+    <path d="M4 4 Q6 3 8 4 T12 4" stroke="#CA3A32" stroke-width="1" opacity="0.3" stroke-linecap="round"/>
+    <!-- 基线 -->
+    <path d="M4 20 H20" stroke="#CA3A32" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

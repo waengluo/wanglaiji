@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- 中国印章样式的确认图标 -->
+    <circle cx="12" cy="12" r="10" fill="#CA3A32" opacity="0.1"/>
+    <circle cx="12" cy="12" r="10" stroke="#CA3A32" stroke-width="1.5"/>
+    <!-- 勾形 -->
+    <path d="M7 12L10.5 15.5L17 9" stroke="#CA3A32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 印章纹理 -->
+    <path d="M12 4 L12 6" stroke="#D2232A" stroke-width="1" opacity="0.3"/>
+    <path d="M12 18 L12 20" stroke="#D2232A" stroke-width="1" opacity="0.3"/>
+    <path d="M4 12 L6 12" stroke="#D2232A" stroke-width="1" opacity="0.3"/>
+    <path d="M18 12 L20 12" stroke="#D2232A" stroke-width="1" opacity="0.3"/>
+</svg>

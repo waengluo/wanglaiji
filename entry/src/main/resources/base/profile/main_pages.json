@@ -1,0 +1,16 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/AddRecordPage",
+    "pages/RecordListPage",
+    "pages/StatisticsPage",
+    "pages/PersonManagementPage",
+    "pages/BatchRecordPage",
+    "pages/DataManagementPage",
+    "pages/SettingsPage",
+    "pages/DrinkReminderManagementPage",
+    "pages/RelationshipAnalysisPage",
+    "pages/EtiquetteKnowledgePage",
+    "pages/AnnualReportPage"
+  ]
+}

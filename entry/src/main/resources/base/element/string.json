@@ -1,0 +1,108 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "往来记应用模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "往来记应用"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "往来记"
+    },
+    {
+      "name": "app_name",
+      "value": "往来记"
+    },
+    {
+      "name": "app_description",
+      "value": "专业的人情往来管理系统"
+    },
+    {
+      "name": "welcome_message",
+      "value": "欢迎使用往来记"
+    },
+    {
+      "name": "add_record",
+      "value": "添加记录"
+    },
+    {
+      "name": "record_list",
+      "value": "记录列表"
+    },
+    {
+      "name": "statistics",
+      "value": "统计分析"
+    },
+    {
+      "name": "person_management",
+      "value": "人物管理"
+    },
+    {
+      "name": "batch_record",
+      "value": "批量录入"
+    },
+    {
+      "name": "data_management",
+      "value": "数据管理"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "loading",
+      "value": "加载中..."
+    },
+    {
+      "name": "no_data",
+      "value": "暂无数据"
+    },
+    {
+      "name": "save_success",
+      "value": "保存成功"
+    },
+    {
+      "name": "save_failed",
+      "value": "保存失败"
+    },
+    {
+      "name": "delete_success",
+      "value": "删除成功"
+    },
+    {
+      "name": "delete_failed",
+      "value": "删除失败"
+    },
+    {
+      "name": "confirm_delete",
+      "value": "确认删除"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "confirm",
+      "value": "确认"
+    },
+    {
+      "name": "ok",
+      "value": "确定"
+    },
+    {
+      "name": "permission_read_media_reason",
+      "value": "需要读取媒体文件以支持数据导入功能"
+    },
+    {
+      "name": "permission_write_media_reason",
+      "value": "需要写入媒体文件以支持数据导出功能"
+    },
+    {
+      "name": "permission_notification_reason",
+      "value": "需要发送通知以便及时提醒您的请酒约定"
+    }
+  ]
+}

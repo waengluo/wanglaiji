@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="216" height="216" viewBox="0 0 216 216" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 - 中国红 -->
+  <rect width="216" height="216" rx="0" fill="#CA3A32"/>
+
+  <!-- 装饰性边框 -->
+  <rect x="13.5" y="13.5" width="189" height="189" rx="40.5" fill="none" stroke="#FFFFFF" stroke-width="1.7" opacity="0.3"/>
+
+  <!-- 文字 "往来记" -->
+  <text x="108" y="97"
+        font-family="Arial, sans-serif"
+        font-size="55.7"
+        font-weight="bold"
+        fill="#FFFFFF"
+        text-anchor="middle"
+        letter-spacing="2.5">往来记</text>
+
+  <!-- 副标题 -->
+  <text x="108" y="143.5"
+        font-family="Arial, sans-serif"
+        font-size="16.9"
+        fill="#FFFFFF"
+        text-anchor="middle"
+        opacity="0.9"
+        letter-spacing="4.2">人情记录</text>
+
+  <!-- 装饰性图案 - 顶部 -->
+  <circle cx="108" cy="30.4" r="3.4" fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- 装饰性图案 - 底部 -->
+  <circle cx="108" cy="185.6" r="3.4" fill="#FFFFFF" opacity="0.5"/>
+</svg>

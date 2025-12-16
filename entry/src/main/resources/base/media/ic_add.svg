@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- 中国风红包样式的添加图标 -->
+    <rect x="6" y="5" width="12" height="14" rx="2" fill="#CA3A32" opacity="0.1"/>
+    <rect x="6" y="5" width="12" height="14" rx="2" stroke="#CA3A32" stroke-width="1.5"/>
+    <!-- 福字形状的加号 -->
+    <path d="M12 9V15" stroke="#CA3A32" stroke-width="2" stroke-linecap="round"/>
+    <path d="M9 12H15" stroke="#CA3A32" stroke-width="2" stroke-linecap="round"/>
+    <!-- 装饰性祥云纹 -->
+    <circle cx="9" cy="8" r="1" fill="#D2232A" opacity="0.3"/>
+    <circle cx="15" cy="8" r="1" fill="#D2232A" opacity="0.3"/>
+</svg>
